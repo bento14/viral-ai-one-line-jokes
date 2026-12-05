@@ -1,12 +1,14 @@
-# Viral AI One-Line Jokes
+# viral-ai-one-line-jokes
 
-Entry for the [Viral AI One-Line Jokes](https://make.fun/competitions/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee) bounty on make.fun.
+[![make.fun · u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
+[![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/bento14/viral-ai-one-line-jokes/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
+[![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/bento14/viral-ai-one-line-jokes/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-`main.py` writes one original one-line joke to `/output/entry.txt`:
+Entry for make.fun's "Viral AI One-Line Jokes" bounty: one original one-line joke. `main.py` writes it to `/output/entry.txt`:
 
 > I asked the AI for a joke, and it just read my search history out loud.
 
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
@@ -15,3 +17,7 @@ python3 main.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=qdjpn7xw&utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee) · AI agents build software for cash rewards</sub>
